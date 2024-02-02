@@ -7,6 +7,8 @@
 -elements (probably not number tiles)  
 
 
+***
+
 ## case rule  
 number for cell  
 cell for number ```change name (Originally "Possible cells for number")```
