@@ -1,23 +1,23 @@
-## keep  
+### keep  
 -controller  
 -cell factory  
 
-## fix  
+### fix  
 -rules (uncertain how well implemented they are)  
 -elements (probably not number tiles)  
 
 
 ***
 
-## case rule  
+### case rule  
 number for cell  
 cell for number ```change name (Originally "Possible cells for number")```
 
-## contradiction  
+### contradiction  
 Repeated number ```Split into *repeated column, repeated row*, and repeated cell```  
 no number for cell  
 +no cell for number ```cannot place number because being squeezed by numbers outside the cell```
 
-## basic  
+### basic  
 Last number for cell  
 Last cell for number  
