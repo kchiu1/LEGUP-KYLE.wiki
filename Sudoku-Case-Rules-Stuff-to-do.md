@@ -9,12 +9,10 @@
 
 ## Case Rule  
 number for cell  
-cell for number
-```change name (Originally "Possible cells for number")```
+cell for number ```change name (Originally "Possible cells for number")```
 
 ## Contradiction  
-Repeated number  
-```Split into *repeated column, repeated row*, and repeated cell```  
+Repeated number ```Split into *repeated column, repeated row*, and repeated cell```  
 no number for cell  
 +no cell for number  
 ```cannot place number because being squeezed by numbers outside the cell```
