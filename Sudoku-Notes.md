@@ -1,1 +1,0 @@
-The place to put all the notes for making sudoku
