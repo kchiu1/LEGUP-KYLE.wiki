@@ -9,7 +9,7 @@
 
 ## Case Rule  
 number for cell  
-cell for number *change name  
+cell for number *change name (Originally "Possible cells for number")
 
 ## Contradiction  
 Repeated number  
