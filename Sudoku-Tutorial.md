@@ -18,7 +18,7 @@ Disclaimer: The term "group" here will refer to any 3x3 region, row, or column.
 <image>
 If a tile can be any certain numbers based on the state of the board, branch off for each of those numbers.
 
-### Possible Cells
+### Possible Cells for Number (Region/Row/Column)
 <image>
 If a number can be in only certain cells of a group, branch off for each of the cells.
 
