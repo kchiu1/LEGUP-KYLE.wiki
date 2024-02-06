@@ -4,6 +4,8 @@ Sudoku is a game that consists of 81 cells made up by a 9x9 grid of cells this t
 
 Clicking on a open tile will increment this space by 1, starting at blank going to 9 and repeating the cycle when clicked again.
 
+Disclaimer: The term "group" here will refer to any 3x3 region, row, or column.
+
 # Rules
 ### Direct rules of the sudoku game
 1. All cells have to have a possible number
@@ -19,3 +21,11 @@ If a tile can be any certain numbers based on the state of the board, branch off
 ### Possible Cells
 <image>
 If a number can be in only certain cells of a group, branch off for each of the cells.
+
+## Contradiction Rules
+### Repeated Number
+If a number exists twice in a group the board is in a state of contradiction.
+### No cell for number
+If a number does not exist in a group and cannot exist in any of the current open cells the board is in a state of contradiction.
+### No number for cell
+If a cell cannot contain any number the board is in a state of contradiction.
