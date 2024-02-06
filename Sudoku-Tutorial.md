@@ -14,7 +14,7 @@ Disclaimer: The term "group" here will refer to any 3x3 region, row, or column.
 
 # LEGUP Proof Rules
 ## Case Rules
-### Possible Numbers
+### Possible Numbers for Cells
 <image>
 If a tile can be any certain numbers based on the state of the board, branch off for each of those numbers.
 
