@@ -13,7 +13,7 @@ number cannot be placed because it would be a duplicate if placed
 #### no cell for number
 no numbers can be placed because of numbers outside the cell blocking it
 # basic rules
-#### Last number for cell
+#### last number for cell
 the last number that can possibly be placed in a cell
-#### Last cell for number
+#### last cell for number
 the last number that can possibly be placed in a row or column
