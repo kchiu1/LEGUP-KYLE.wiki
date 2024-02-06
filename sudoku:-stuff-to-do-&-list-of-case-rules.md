@@ -26,5 +26,8 @@ Last cell for number
 ## 2/6 Update:
 
 Test Board: 14538464
-
+### EXAMPLE BOARD
 <img width="192" alt="image" src="https://github.com/kchiu1/LEGUP-KYLE/assets/152306707/dc644e28-6c2a-41b6-89bc-e81c62590c73">
+### SOLUTION
+<img width="291" alt="image" src="https://github.com/kchiu1/LEGUP-KYLE/assets/152306707/6ebf0513-ada7-4e69-91cf-f2eba443c4e0">
+Issues with existing code: 
