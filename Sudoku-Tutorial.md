@@ -9,3 +9,9 @@ Clicking on a open tile will increment this space by 1, starting at blank going 
 1. All cells have to have a possible number
 2. A number cannot exist twice in the same 3x3 region, row, or column
 3. A number cannot be omitted from any 3x3 region, row, or column
+
+# LEGUP Proof Rules
+## Case Rules
+### Possible Numbers
+<image>
+If a tile can be any certain numbers based on the state of the board, branch off for each of those numbers.
