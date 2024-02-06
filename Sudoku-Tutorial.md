@@ -1,3 +1,11 @@
-Sudoku is a grid puzzle game with a 3x3 assortment of 3x3 grids. All these grid slots are cells which when the puzzle is finished should contain a number from 1-9 inclusive. At the start any number of these cells can contain a number and your job is to fill all these cells with their missing numbers.
+# Sudoku
 
-Clicking on a open tile
+Sudoku is a game that consists of 81 cells made up by a 9x9 grid of cells this then has 9 regions of 3x3 grids each containing 9 squares. Each number 1 through 9 exists exactly once in each row, column, and 3x3 region. Your job is to give each of these cells a number with no interference, solving the grid.
+
+Clicking on a open tile will increment this space by 1, starting at blank going to 9 and repeating the cycle when clicked again.
+
+# Rules
+### Direct rules of the sudoku game
+1. All cells have to have a possible number
+2. A number cannot exist twice in the same 3x3 region, row, or column
+3. A number cannot be omitted from any 3x3 region, row, or column
