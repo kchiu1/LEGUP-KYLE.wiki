@@ -30,8 +30,8 @@ Test Board: 14538464
 <img width="192" alt="image" src="https://github.com/kchiu1/LEGUP-KYLE/assets/152306707/dc644e28-6c2a-41b6-89bc-e81c62590c73">
 
 ### SOLUTION
-<img width="192" alt="image" src="https://github.com/kchiu1/LEGUP-KYLE/assets/152306707/6ebf0513-ada7-4e69-91cf-f2eba443c4e0">
-
-Issues with existing code: 
+<img width="192" alt="image" src="https://github.com/kchiu1/LEGUP-KYLE/assets/152306707/b67fc37e-63c7-4957-a136-66eb3533c01f">
+Issues with existing code:
+ 
 possible numbers for cell/cell for number swapped (both wrong anyway)
 advanced deduction is a dev tool
