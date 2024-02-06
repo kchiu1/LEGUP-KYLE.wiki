@@ -23,7 +23,8 @@ Last number for cell
 Last cell for number  
 ***
 
-##2/6 Update:
+## 2/6 Update:
+
 Test Board: 14538464
 
 <img width="192" alt="image" src="https://github.com/kchiu1/LEGUP-KYLE/assets/152306707/dc644e28-6c2a-41b6-89bc-e81c62590c73">
