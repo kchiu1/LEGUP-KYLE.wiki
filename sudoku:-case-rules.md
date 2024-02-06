@@ -6,7 +6,7 @@ a number can only fit in certain cells in a group.
 ## contradiction rules
 ### repeated number (row/column)
 a number is repeated in a row or column (cannot place number)
-### repeated Number (cells)
+### repeated number (cells)
 a number is repeated in a cell (cannot place number)
 ### no number for cell
 number cannot be placed because it would be a duplicate if placed
