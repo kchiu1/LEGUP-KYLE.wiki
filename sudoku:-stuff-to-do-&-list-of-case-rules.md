@@ -27,7 +27,7 @@ Last cell for number
 
 ## 2/6 Update:
 
-Test Board: 14538464
+Test Board: Basic Rules.14538464
 
 
 ### EXAMPLE BOARD
