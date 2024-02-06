@@ -30,11 +30,9 @@ Test Board: 14538464
 
 ### EXAMPLE BOARD
 
-
 <img width="192" alt="image" src="https://github.com/kchiu1/LEGUP-KYLE/assets/152306707/dc644e28-6c2a-41b6-89bc-e81c62590c73">
 
 ### SOLUTION
-
 
 <img width="192" alt="image" src="https://github.com/kchiu1/LEGUP-KYLE/assets/152306707/b67fc37e-63c7-4957-a136-66eb3533c01f">
 
