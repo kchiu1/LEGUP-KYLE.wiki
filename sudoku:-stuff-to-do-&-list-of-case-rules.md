@@ -42,3 +42,5 @@ Issues with existing code:
  
 possible numbers for cell/cell for number swapped (both wrong anyway)
 advanced deduction is a dev tool
+new contradiction, fix case rules, fix other rules
+fix names
