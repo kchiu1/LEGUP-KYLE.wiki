@@ -1,9 +1,9 @@
-## case rules:
+# case rules:
 ### number for cell
 you can only fill in a cell with certain numbers. 
 ### cell for number
 a number can only fit in certain cells in a group. 
-## contradiction rules
+# contradiction rules
 ### repeated number (row/column)
 a number is repeated in a row or column (cannot place number)
 ### repeated number (cells)
@@ -12,7 +12,7 @@ a number is repeated in a cell (cannot place number)
 number cannot be placed because it would be a duplicate if placed
 ### no cell for number
 no numbers can be placed because of numbers outside the cell blocking it
-## basic rules
+# basic rules
 ### Last number for cell
 the last number that can possibly be placed in a cell
 ### Last cell for number
