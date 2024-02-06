@@ -15,3 +15,7 @@ Clicking on a open tile will increment this space by 1, starting at blank going 
 ### Possible Numbers
 <image>
 If a tile can be any certain numbers based on the state of the board, branch off for each of those numbers.
+
+### Possible Cells
+<image>
+If a number can be in only certain cells of a group, branch off for each of the cells.
