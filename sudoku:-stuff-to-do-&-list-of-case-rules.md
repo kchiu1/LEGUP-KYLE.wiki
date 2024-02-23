@@ -47,3 +47,8 @@ Issues with existing code:
 - new contradiction, fix case rules, fix other rules
 
 - fix names
+
+## 2/23 Update:
+
+NEW:
+add possible number for row, column, cell
