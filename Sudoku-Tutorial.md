@@ -16,10 +16,12 @@ Disclaimer: The term "group" here will refer to any 3x3 region, row, or column.
 ## Case Rules
 ### Possible Numbers for Cells
 <img width="150" alt="image" src="https://cdn.discordapp.com/attachments/1202008301412294789/1223374708226134036/PossibleValues.png?ex=66199f7b&is=66072a7b&hm=72e0cdc939ee653839bd22385f54e03c21cf0906ea98f4576638a579a9097929&">
+
 If a tile can be any certain numbers based on the state of the board, branch off for each of those numbers.
 
 ### Possible Cells for Number (Region/Row/Column)
 <img width="150" alt="image" src="https://cdn.discordapp.com/attachments/1202008301412294789/1223374660549218434/possible_cells_number_region.png?ex=66199f70&is=66072a70&hm=e198399d31c4609a5cd820e0924c49208a487fb8f186267f7c2d0c68449c29b5&">
+
 If a number can be in only certain cells of a group, branch off for each of the cells.
 
 ## Contradiction Rules
