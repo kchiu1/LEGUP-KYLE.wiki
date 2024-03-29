@@ -16,6 +16,9 @@ Disclaimer: The term "group" here will refer to any 3x3 region, row, or column.
 ## Case Rules
 ### Possible Numbers for Cells
 <image>
+![possible_cells_number_region](https://github.com/kchiu1/LEGUP-KYLE/assets/55564321/9694050d-7d2a-47e2-8621-0d864fce0300)
+
+
 If a tile can be any certain numbers based on the state of the board, branch off for each of those numbers.
 
 ### Possible Cells for Number (Region/Row/Column)
