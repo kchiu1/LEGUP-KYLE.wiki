@@ -30,9 +30,9 @@ If a number can be in only certain cells of a group, branch off for each of the 
 <image>
 If a number exists twice in a group the board is in a state of contradiction.
 
-### No cell for number
+### No cell for number (Row/Column/Region)
 <image>
-If a number does not exist in a group and cannot exist in any of the current open cells the board is in a state of contradiction.
+If a number does not exist in a group and cannot exist in any of the current open cells the board is in a state of contradiction. This is separated into 3 parts, one for row, column and region.
 
 ### No number for cell
 <image>
