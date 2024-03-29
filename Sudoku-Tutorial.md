@@ -39,14 +39,14 @@ This is a direct violation of rule #1. If a number does not exist in a group and
 ### No number for cell
 <img width="150" alt="image" src="https://media.discordapp.net/attachments/1202008301412294789/1223374661216108604/NoSolution.png?ex=66199f70&is=66072a70&hm=59f6c06362a78984d0cd1a9ae6a57f3751d8b285d1abff59c1a510828963ad10&=&format=webp&quality=lossless&width=125&height=125">
 
-If a cell cannot contain any number the board is in a state of contradiction.
+This is a direct violation of rule #3. If a cell cannot contain any number the board is in a state of contradiction.
 
 ## Basic Rules
 
 ### Last number for cell
 <img width="150" alt="image" src="https://media.discordapp.net/attachments/1202008301412294789/1223374660780163142/forcedByDeduction.png?ex=66199f70&is=66072a70&hm=943aa21cdc1309c63aad94d4de2f6e4a1b0960b9c273db754f9a330a529a840d&=&format=webp&quality=lossless&width=125&height=125">
 
-If only one number is left to be possible for this cell, this cell must contain that number.
+This rule is extended from rule #3. If only one number is left to be possible for this cell, this cell must contain that number to not allow a group to be in violation.
 
 ### Last cell for number
 <img width="150" alt="image" src="https://media.discordapp.net/attachments/1202008301412294789/1223374660549218434/possible_cells_number_region.png?ex=66199f70&is=66072a70&hm=e198399d31c4609a5cd820e0924c49208a487fb8f186267f7c2d0c68449c29b5&=&format=webp&quality=lossless&width=125&height=125">
