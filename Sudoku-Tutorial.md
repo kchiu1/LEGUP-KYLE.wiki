@@ -16,7 +16,7 @@ Disclaimer: The term "group" here will refer to any 3x3 region, row, or column.
 ## Case Rules
 ### Possible Numbers for Cells
 <image>
-<img width="192" alt="image" src="https://cdn.discordapp.com/attachments/1202008301412294789/1223374660549218434/possible_cells_number_region.png?ex=66199f70&is=66072a70&hm=e198399d31c4609a5cd820e0924c49208a487fb8f186267f7c2d0c68449c29b5&">
+<img width="150" alt="image" src="https://cdn.discordapp.com/attachments/1202008301412294789/1223374660549218434/possible_cells_number_region.png?ex=66199f70&is=66072a70&hm=e198399d31c4609a5cd820e0924c49208a487fb8f186267f7c2d0c68449c29b5&">
 
 
 If a tile can be any certain numbers based on the state of the board, branch off for each of those numbers.
