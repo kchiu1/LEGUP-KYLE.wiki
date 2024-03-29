@@ -27,15 +27,15 @@ If a number can be in only certain cells of a group, branch off for each of the 
 ## Contradiction Rules
 
 ### Repeated Number
-<image>
+<img width="150" alt="image" src="https://cdn.discordapp.com/attachments/1202008301412294789/1223374708427456703/RepeatedNumber.png?ex=66199f7b&is=66072a7b&hm=a091b2264a4aaae97bfa13712b4d7da952d898e274d78b7df10cfcd618d2108c&">
 If a number exists twice in a group the board is in a state of contradiction.
 
-### No cell for number (Row/Column/Region)
-<image>
-If a number does not exist in a group and cannot exist in any of the current open cells the board is in a state of contradiction. This is separated into 3 parts, one for row, column and region.
+### No cell for number
+<img width="150" alt="image" src="https://cdn.discordapp.com/attachments/1202008301412294789/1223374707965820949/NoCellForNumberRegion.png?ex=66199f7b&is=66072a7b&hm=e2dbd77dc4ccaf592bb54583f9e771f13dc7ec48ac3457a0934aa85a3b4b73c8&">
+If a number does not exist in a group and cannot exist in any of the current open cells the board is in a state of contradiction.
 
 ### No number for cell
-<image>
+<img width="150" alt="image" src="https://media.discordapp.net/attachments/1202008301412294789/1223374661216108604/NoSolution.png?ex=66199f70&is=66072a70&hm=59f6c06362a78984d0cd1a9ae6a57f3751d8b285d1abff59c1a510828963ad10&=&format=webp&quality=lossless&width=125&height=125">
 If a cell cannot contain any number the board is in a state of contradiction.
 
 ## Basic Rules
